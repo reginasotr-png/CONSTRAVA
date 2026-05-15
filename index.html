@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Constrava Home</title>
+        <!-- para la tipografia-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
+            rel="stylesheet" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-light py-4">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="">
+                    <img class="img-fluid" src="img/logo%20(2).png" alt="" width="100px" height="48px" />
+                </a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#nav_lc"
+                    aria-controls="nav_lc"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="nav_lc">
+                    <ul
+                        class="d-none d-lg-flex navbar-nav mx-auto my-3 my-lg-0 position-absolute top-50 start-50 translate-middle">
+                        <li class="nav-item me-4"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item me-4"><a class="nav-link" href="ourproducts.html">Our products</a></li>
+                        <li class="nav-item me-4"><a class="nav-link" href="ourteam.html">Our team </a></li>
+                        <li class="nav-item me-4"><a class="nav-link" href="FAQ.html"> FAQ</a></li>
+                        <li class="nav-item me-4"><a class="nav-link" href="Contacto.html"> Contact us</a></li>
+                    </ul>
+                    <ul class="navbar-nav my-3 my-lg-0 d-lg-none">
+                        <li class="nav-item me-4"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item me-4"><a class="nav-link" href="ourproducts.html">Our products</a></li>
+                        <li class="nav-item me-4"><a class="nav-link" href="ourteam.html">Our team</a></li>
+                        <li class="nav-item me-4"><a class="nav-link" href="FAQ.html"> FAQ</a></li>
+                        <li class="nav-item me-4"><a class="nav-link" href="Contacto.html"> Contact us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="banner">
+            <!-- Slide 1 -->
+            <div
+                class="slide active"
+                style="
+                    background-image: url(&quot;https://images.trvl-media.com/lodging/90000000/89350000/89348200/89348139/9f411a60.jpg?impolicy=resizecrop&rw=1200&rh=800&ra=fill&quot;);
+                ">
+                <div class="overlay"></div>
+                <div class="content">
+                    <h1>Design that transforms spaces</h1>
+                    <p>Materials, texture, and architecture in perfect harmony.</p>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div
+                class="slide"
+                style="
+                    background-image: url(https://media.admagazine.com/photos/64a316d155875a8da74b2caf/master/pass/coll1.jpg);
+                ">
+                <div class="overlay"></div>
+                <div class="content">
+                    <h1>Natural elegance.</h1>
+                    <p>Inspired by contemporary trends.</p>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div
+                class="slide"
+                style="
+                    background-image: url(https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_1638/https://www.staymag.com/wp-content/uploads/2025/07/comedor-rustico-1638x2048.jpg);
+                ">
+                <div class="overlay"></div>
+                <div class="content">
+                    <h1>Spaces with identity.</h1>
+                    <p>Create unique environments with modern design.</p>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div
+                class="slide"
+                style="
+                    background-image: url(https://thedesignawards.co.uk/wp-content/uploads/2025/10/Interior-Design-Scheme-Global-Vanikoy-Villa-Project-by-Erdem-Hamza-Architect-2-1536x1152.jpg);
+                ">
+                <div class="overlay"></div>
+                <div class="content">
+                    <h1>Design that elevates every detail.</h1>
+                    <p>Form, light, and materials in seamless balance.</p>
+                </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div
+                class="slide"
+                style="
+                    background-image: url(https://www.aparici.com/storage/terracota-bano-rustico-vintage-azulejos-terracota-1697619339GsB8T.jpg);
+                ">
+                <div class="overlay"></div>
+                <div class="content">
+                    <h1>Living through materials.</h1>
+                    <p>Spaces that adapt to you.</p>
+                </div>
+            </div>
+
+            <!-- Slide 6 -->
+            <div
+                class="slide"
+                style="background-image: url(https://i.pinimg.com/1200x/94/be/2a/94be2a6b861a6bc53c3410bbf91ebc19.jpg)">
+                <div class="overlay"></div>
+                <div class="content">
+                    <h1>Honest materials, intentional design.</h1>
+                    <p>Surfaces that tell a story through texture and form.</p>
+                </div>
+            </div>
+            <div class="cta">
+                <a href="ourproducts.html" class="btn">EXPLORE MORE</a>
+            </div>
+        </div>
+
+        <script>
+            const slides = document.querySelectorAll(".slide");
+            let index = 0;
+
+            setInterval(() => {
+                slides[index].classList.remove("active");
+                index = (index + 1) % slides.length;
+                slides[index].classList.add("active");
+            }, 5000);
+        </script>
+
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <div class="lc-block">
+                        <h2 class="display-6 mb-4">OUR APPROACH</h2>
+                        <br />
+                        <br />
+
+                        <p class="fs-5 fw-light mx-auto">
+                            We focus on the design stage, where the most important environmental decisions are made. By
+                            integrating energy efficiency, water strategies, and responsible material selection from the
+                            start, we transform inefficiency into an opportunity for smarter and more sustainable
+                            solutions.
+                        </p>
+                        <br /><br />
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="img-box">
+                        <img src="img/energia.png" alt="Energy & Water" />
+                    </div>
+                    <br />
+                    <p class="fs-6 fw-light mx-auto" style="max-width: 400px">ENERGY & WATER EFFICIENCY</p>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="img-box">
+                        <img src="img/material.jpg" alt="Material Strategy" />
+                    </div>
+                    <br />
+
+                    <p class="fs-6 fw-light mx-auto" style="max-width: 400px">RESPONSIBLE MATERIAL STRATEGY</p>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="img-box">
+                        <img src="img/performance.jpg" alt="Performance" />
+                    </div>
+                    <br />
+
+                    <p class="fs-6 fw-light mx-auto" style="max-width: 400px">PERFORMANCE-BASED DESIGN</p>
+                </div>
+            </div>
+        </div>
+        <!-- aqui empieza el code del video -->
+
+        <div class="position-relative overflow-hidden">
+            <div class="d-flex video-section" lc-helper="video-bg">
+                <video
+                    style="z-index: 1; object-fit: cover; object-position: 50% 50%"
+                    class="position-absolute w-100 min-vh-100"
+                    autoplay=""
+                    preload=""
+                    muted=""
+                    loop=""
+                    playsinline="">
+                    <source src="img/Arc.%20Draped%20House.mp4" type="video/mp4" />
+                </video>
+                <div style="z-index: 2" class="align-self-center text-center text-light col-md-8 offset-md-2">
+                    <div class="lc-block mb-4">
+                        <div editable="rich">
+                            <h1 class="display-1 fw-bolder">Like what you see?</h1>
+                        </div>
+                    </div>
+
+                  
+                        <div editable="rich">
+                            <p class="fs-5">
+                                We’re ready to bring your next big idea to life.<br> Choose your next step below.
+                            </p>
+                        </div>
+                  
+
+                    <div class="lc-block">
+                    
+                        <div class="lc-block d-flex justify-content-center">
+                            <a href="Contacto.html" class="btn btn-outline-light btn-lg px-4 custom-font"
+                                >Get in touch</a
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- aqui empieza el code de seccion 3 -->
+
+        <div class="container">
+            <div class="row align-items-md-center mb-5">
+                <div class="col-md-12">
+                    <div class="lc-block text-center">
+                        <span editable="inline" class="small mt-4 d-block"></span>
+                        <h2 editable="inline" class="display-6 mb-4">
+                            <b>IMPACT & SUSTAINABILITY</b>
+                        </h2>
+                        <br />
+                    </div>
+                    <!-- /lc-block -->
+                </div>
+                <!-- /col -->
+            </div>
+
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6">
+                    <div class="lc-block mb-4">
+                        <h4>Sustainability is a key pillar of Constrava’s business strategy.</h4>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="lc-block text-muted">
+                        <p class="fs-5 fw-light mx-auto">
+                            Our commitment to sustainability goes beyond legal requirements, contributing globally to
+                            two ambitious sustainability goals. Our work contributes to more efficient, responsible, and
+                            resilient built environments by reducing resource consumption and promoting long-term
+                            performance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div>
+            <div class="row text-center">
+                <div class="col-md-6">
+                    <img src="img/cuidad.jpg" class="img-fluid w-50 mb-4" />
+                    <p class="fs-6 fw-light mx-auto" style="max-width: 400px">
+                        SDG 11 – Sustainable Cities and Communities Improving the quality and efficiency of built
+                        environments.
+                    </p>
+                </div>
+
+                <div class="col-md-6">
+                    <img src="img/sustain.jpg" class="img-fluid w-50 mb-4" />
+                    <p class="fs-6 fw-light mx-auto" style="max-width: 400px">
+                        SDG 12 – Responsible Consumption and Production Promoting efficient resource use and reducing
+                        environmental impact.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <section>
+            <div class="container d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+                <div class="col-md-4 d-flex align-items-center">
+                    <div class="lc-block text-center mb-2 mb-md-0">
+                        <span editable="inline" class="text-muted"> © 2026, CONSTRAVA</span>
+                    </div>
+                </div>
+
+                <div class="col-md-4 justify-content-end d-flex gap-3">
+                    <div class="lc-block">
+                        <a href="https://www.facebook.com/share/1BDaEQ2fZD/?mibextid=wwXIfr" target="_blank">
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="1.7em"
+                                height="2em"
+                                fill="gray"
+                                viewBox="0 0 16 16"
+                                lc-helper="svg-icon"
+                                class="">
+                                <path
+                                    d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="lc-block">
+                        <a href="https://www.instagram.com/constrava.26/" target="_blank">
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="1.7em"
+                                height="2em"
+                                fill="gray"
+                                viewBox="0 0 16 16"
+                                style=""
+                                lc-helper="svg-icon">
+                                <path
+                                    d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="lc-block">
+                        <a href="https://www.tiktok.com/@constrava?_r=1&_t=ZS-96MxwAnvj9e" target="_blank">
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="1.6em"
+                                height="2em"
+                                fill="gray"
+                                class="bi bi-tiktok"
+                                viewBox="0 0 16 16">
+                                <path
+                                    d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+    </body>
+</html>
